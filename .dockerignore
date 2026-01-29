@@ -1,0 +1,7 @@
+.git
+.gitignore
+*.o
+httpserver
+download.txt
+new.txt
+test*.txt
